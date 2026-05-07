@@ -1,3 +1,5 @@
+# Without the __init__() method, you would need to set properties manually for each object:
+
 class Fruit:
     def __init__(self, name: str, color: str):
         """
